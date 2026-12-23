@@ -4,9 +4,9 @@
 ![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/linjiangyu52-coder/elevator-excuse-p793/rank.svg)
 ![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/linjiangyu52-coder/elevator-excuse-p793/reward.svg)
 
-Entry for the make.fun competition **The Funniest One-Line Excuse Your
-Elevator Gave for Stopping Between Floors**:
-https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83
+Entry for the make.fun competition [**The Funniest One-Line Excuse Your
+Elevator Gave for Stopping Between Floors**](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+on [make.fun](https://make.fun).
 
 `main.py` writes the one-line excuse, in the elevator's own voice, to
 `/output/entry.txt` (falling back to `./entry.txt` for local runs):
